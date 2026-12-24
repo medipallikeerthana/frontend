@@ -1,0 +1,10 @@
+import { ShieldCheck, Sparkles, Users } from 'lucide-react'
+
+export function About() {
+  return <div className="page-container"><section className="about-hero"><span>About ShopNest</span><h1>Thoughtful shopping,<br />made beautifully simple.</h1><p>ShopNest is a modern demo marketplace created to make discovering quality essentials clear, enjoyable, and effortless.</p></section><div className="about-grid"><article><ShieldCheck /><h2>Our mission</h2><p>To bring reliable products and transparent experiences together in one welcoming storefront.</p></article><article><Sparkles /><h2>Our vision</h2><p>To create a digital shopping experience that feels personal, trustworthy, and genuinely useful.</p></article><article><Users /><h2>Customer first</h2><p>Every detail is designed to help customers compare, choose, and shop with confidence.</p></article></div><section className="about-highlight"><div><span>Why choose us</span><h2>Quality and clarity in every order</h2></div><ul><li>Curated product selections</li><li>Clear pricing and discounts</li><li>Simple account and order management</li><li>Responsive customer support</li></ul></section></div>
+}
+
+export function Contact() {
+  const submit = (event) => { event.preventDefault(); alert('Your demo message has been received.'); event.currentTarget.reset() }
+  return <div className="page-container"><div className="page-heading"><span>We would love to hear from you</span><h1>Contact us</h1></div><div className="contact-layout"><form className="contact-form" onSubmit={submit}><div className="form-grid"><label>Name<input required /></label><label>Email<input type="email" required /></label></div><label>Subject<input required /></label><label>Message<textarea required /></label><button className="primary-button">Send message</button></form><aside className="contact-info"><h2>ShopNest support</h2><p><strong>Email</strong><br />hello@shopnest.demo</p><p><strong>Phone</strong><br />+91 00000 00000</p><p><strong>Address</strong><br />Placeholder demo address</p></aside></div></div>
+}
